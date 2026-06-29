@@ -1,0 +1,41 @@
+<body>
+    <div class="container my-4">
+        <h1 class="text-center mb-4">API Rick and Morty</h1>
+        
+        <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea: API Rick and Morty</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="rickmorty.css">
+</head>
+        <div class="d-flex gap-2 justify-content-center mb-4">
+            <button class="btn btn-primary" onclick="showCharacters()">1. Mostrar 10 Personajes</button>
+            <button class="btn btn-success" onclick="showGroupedCharacters()">2. Agrupar por Especie</button>
+        </div>
+
+        <div class="row">
+            <div class="col-md-7">
+                <h3>Lista de Personajes</h3>
+                <section id="characters" class="row row-cols-1 row-cols-sm-2 g-3 mb-4">
+                    </section>
+            </div>
+
+            <div class="col-md-5">
+                <h3>Agrupación por Especie</h3>
+                <div id="grouped-list" class="alert alert-secondary p-3 mb-4">
+                    <p class="text-muted">Presiona "Agrupar por Especie" para ver el ordenamiento.</p>
+                </div>
+
+                <h3>Ficha Individual</h3>
+                <div id="single-card">
+                    <p class="text-muted">Haz clic en "Ver Ficha" en cualquier personaje para cargar sus detalles aquí.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./rickmorty.js"></script>
+</body>

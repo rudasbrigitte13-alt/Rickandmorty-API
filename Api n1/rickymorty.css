@@ -1,0 +1,43 @@
+/* Estilos personalizados para la tarea de Rick and Morty */
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h3 {
+    color: #212529;
+    font-weight: 700;
+}
+
+/* Efecto hover para las tarjetas de los personajes */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #e0e0e0;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para la lista ordenada de especies */
+#grouped-list ol {
+    padding-left: 0;
+}
+
+#grouped-list ul {
+    list-style-type: circle;
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+/* Animación simple para la ficha individual */
+#single-card .card {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}

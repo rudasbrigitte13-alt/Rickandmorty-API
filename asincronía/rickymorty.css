@@ -1,0 +1,109 @@
+/* rickmorty.css */
+
+/* Configuración General */
+body {
+    background-color: #1e2229; /* Fondo oscuro espacial */
+    color: #f8f9fa;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+h1 {
+    color: #00ff87; /* Verde portal brillante */
+    text-shadow: 0 0 10px rgba(0, 255, 135, 0.3);
+    font-weight: 800;
+}
+
+h3 {
+    color: #00bfff; /* Azul cian espacial */
+    font-weight: 600;
+}
+
+/* Tarjetas de los Personajes (Lista Principal) */
+#characters .card {
+    background-color: #2a2f3b;
+    border: 2px solid #3a4151;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por encima de una tarjeta */
+#characters .card:hover {
+    transform: translateY(-8px);
+    border-color: #00ff87; /* Cambia a verde portal */
+    box-shadow: 0 12px 24px rgba(0, 255, 135, 0.2);
+}
+
+#characters .card-title {
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+#characters .card-text {
+    color: #b0b7c6;
+}
+
+/* Contenedores de Información (Agrupación y Ficha) */
+#grouped-list, #single-card .card {
+    background-color: #2a2f3b !important;
+    border: 2px solid #3a4151 !important;
+    color: #f8f9fa !important;
+    border-radius: 12px;
+}
+
+/* Estilos de la Lista Agrupada por Especie */
+#grouped-list ol {
+    padding-left: 15px;
+}
+
+#grouped-list .list-group-item {
+    background-color: transparent;
+    border: none;
+    color: #00ff87 !important; /* Nombre de la especie en verde */
+    font-size: 1.1rem;
+}
+
+#grouped-list ul {
+    list-style-type: square;
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+#grouped-list ul li {
+    color: #e2e8f0; /* Nombre de los personajes en blanco hueso */
+    font-size: 0.95rem;
+}
+
+/* Ficha Individual Destacada */
+#single-card .card {
+    border-color: #00bfff !important; /* Borde azul para destacar */
+    box-shadow: 0 8px 16px rgba(0, 191, 255, 0.15);
+    animation: aparecer Ficha 0.4s ease-out;
+}
+
+#single-card .card-title {
+    color: #00bfff;
+    font-weight: 700;
+}
+
+#single-card .card-body {
+    background-color: #232731 !important;
+}
+
+/* Animación suave para cuando aparezca la ficha */
+@keyframes aparecerFicha {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Ajustes para textos vacíos informativos */
+.text-muted {
+    color: #8a94a6 !important;
+}
